@@ -17,7 +17,7 @@ CHANGES vs original:
 #.\.venv\Scripts\python.exe -m streamlit run app.py
 from __future__ import annotations
 # At the top of app.py
-#nse-sentinel-v3o-jmasdj9sgpde4gertzb3do -->> For WEbchecking
+#https://nse-sentinel-v3o-jmasdj9sgpde4gertzb3do.streamlit.app/ -->> For WEbchecking
 import io
 import threading
 import time
